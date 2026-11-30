@@ -1,0 +1,256 @@
+
+
+
+.admin-manage.booking-inspect { min-width: 0; overflow-wrap: anywhere; }
+.admin-manage .booking-inspect-header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem; margin-block-end: 1.25rem; }
+.admin-manage .booking-inspect-header h1 { margin: .15rem 0 0; font-size: clamp(1.6rem, 3vw, 2.35rem); }
+.admin-manage .booking-inspect-summary {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 10rem), 1fr));
+    margin: 0 0 1rem;
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    background: #f4f8f6;
+}
+.admin-manage .booking-inspect-summary > div { padding: .85rem 1rem; }
+.admin-manage .booking-inspect-summary dt,
+.admin-manage .booking-inspect-fields dt { color: var(--muted); font-size: .875rem; }
+.admin-manage .booking-inspect-summary dd { margin: .25rem 0 0; font-size: 1.15rem; font-weight: 750; }
+.admin-manage .booking-inspect-summary small,
+.admin-manage .booking-inspect-fields small { display: block; margin-block-start: .2rem; font-weight: 400; color: var(--muted); }
+.admin-manage .booking-inspect-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr));
+    gap: 1rem;
+    margin-block: 1rem;
+}
+.admin-manage .booking-inspect-section { min-width: 0; }
+.admin-manage .booking-inspect-section h2 { font-size: 1.15rem; margin: 0 0 .65rem; }
+.admin-manage .booking-inspect-description { margin: 0; line-height: 1.75; white-space: pre-line; }
+.admin-manage .booking-inspect-fields { margin: 0; }
+.admin-manage .booking-inspect-fields > div {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+    gap: .2rem .75rem;
+    padding-block: .65rem;
+    border-block-end: 1px solid var(--line);
+}
+.admin-manage .booking-inspect-fields > div:last-child { border-block-end: 0; }
+.admin-manage .booking-inspect-fields dd { margin: 0; }
+.admin-manage .booking-inspect-timeline { grid-column: 1 / -1; }
+@media (max-width: 420px) {
+    .admin-manage .booking-inspect-fields > div { grid-template-columns: minmax(0, 1fr); }
+}
+
+.admin-manage .page-intro {
+    margin: 6px 0 0;
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.admin-manage .stats {
+    grid-template-columns: repeat(auto-fit, minmax(145px, 1fr));
+}
+
+.admin-manage td.nowrap {
+    white-space: nowrap;
+}
+
+.admin-manage .stat small {
+    display: block;
+    margin-top: 4px;
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.admin-manage .panel-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 14px;
+}
+
+.admin-manage .panel-head h3 {
+    margin: 0;
+}
+
+.admin-manage .results-count {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.admin-manage table td {
+    vertical-align: middle;
+}
+
+.admin-manage .row-actions {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap;
+}
+
+.admin-manage .cell-title {
+    display: block;
+    font-weight: 700;
+}
+
+.admin-manage .cell-sub {
+    display: block;
+    margin-top: 2px;
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.admin-manage .category-cell {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-width: 220px;
+}
+
+.admin-manage .category-cell .directory-photo {
+    width: 64px;
+    height: 44px;
+    flex-shrink: 0;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 1px solid var(--line);
+}
+
+.admin-manage .empty-state {
+    padding: 36px 16px;
+    text-align: center;
+    color: var(--muted);
+}
+
+.admin-manage .empty-state strong {
+    display: block;
+    margin-bottom: 6px;
+    color: var(--ink);
+    font-size: 16px;
+}
+
+
+.admin-manage .form-panel {
+    max-width: 720px;
+}
+
+.admin-manage .field-hint {
+    display: block;
+    margin-top: 4px;
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.admin-manage .field-error {
+    display: block;
+    margin-top: 4px;
+    color: var(--danger);
+    font-size: 13px;
+}
+
+.admin-manage .field.has-error input,
+.admin-manage .field.has-error textarea,
+.admin-manage .field.has-error select {
+    border-color: var(--danger);
+}
+
+.admin-manage .current-image {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 8px;
+}
+
+.admin-manage .current-image .directory-photo {
+    width: 140px;
+    height: 90px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 1px solid var(--line);
+}
+
+.admin-manage .form-actions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-top: 18px;
+}
+
+
+.admin-manage .details-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 16px;
+}
+
+.admin-manage .details-list {
+    display: grid;
+    grid-template-columns: 140px 1fr;
+    gap: 10px 14px;
+    margin: 0;
+}
+
+.admin-manage .details-list dt {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.admin-manage .details-list dd {
+    margin: 0;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+
+.admin-manage .message-body {
+    padding: 16px;
+    background: var(--bg);
+    border-radius: 10px;
+    line-height: 1.9;
+    white-space: pre-line;
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 640px) {
+    .admin-manage .details-list {
+        grid-template-columns: 1fr;
+        gap: 2px;
+    }
+
+    .admin-manage .details-list dd {
+        margin-bottom: 10px;
+    }
+
+    .admin-manage .dash-title {
+        flex-wrap: wrap;
+    }
+}
+
+/* Filter bar: fields share the row and grow; the action buttons sit at the end
+   of the row (left in RTL). If they don't fit, they wrap to the end of the next line. */
+.admin-manage .hub-filters {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    gap: 12px;
+}
+
+.admin-manage .hub-filters .field {
+    flex: 1 1 160px;
+    min-width: 0;
+}
+
+.admin-manage .hub-filters .filter-actions {
+    flex: 0 0 auto;
+    flex-wrap: nowrap;
+    gap: 8px;
+    margin-inline-start: auto;
+}
+
+.admin-manage .hub-filters .filter-actions .btn {
+    padding-inline: 18px;
+    white-space: nowrap;
+}

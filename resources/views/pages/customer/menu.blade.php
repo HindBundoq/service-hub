@@ -1,0 +1,1 @@
+@include('components.sidebars.customer')
